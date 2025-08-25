@@ -6,7 +6,7 @@ import { ProductModule } from './product/product.module';
 import { PrismaModule } from 'prisma/prisma.module';
 
 @Module({
-  imports: [UploadModule, ProductModule, PrismaModule],
+  imports: [ProductModule, PrismaModule, UploadModule],
   controllers: [AppController],
   providers: [AppService],
 })
